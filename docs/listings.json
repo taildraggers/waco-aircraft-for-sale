@@ -1,0 +1,65 @@
+{
+ "version": 1,
+ "page_title": "Other Waco Ads on the Web",
+ "updated": "2026-11-29T12:03:05+00:00",
+ "count": 4,
+ "disclaimer": "External listings are provided for informational purposes. Taildraggers.com is not affiliated with or endorsed by the originating listing sites. Listing information remains the responsibility of the original publisher. Clicking an external listing will take you to the source website.",
+ "search_heading": "Search More Waco Listings",
+ "search_intro": "View additional Waco listings at these fine sites:",
+ "search_links": [
+  {
+   "name": "Trade-A-Plane",
+   "url": "https://www.trade-a-plane.com/filtered/search?s-type=aircraft&s-keyword-search=waco&s-original-search=waco"
+  },
+  {
+   "name": "Controller",
+   "url": "https://www.controller.com/listings?keywords=waco"
+  },
+  {
+   "name": "ASO",
+   "url": "https://aso.com/search?q=Waco"
+  }
+ ],
+ "listings": [
+  {
+   "title": "1998 Waco UPF-7",
+   "url": "https://www.barnstormers.com/classified-2083402-1998-Waco-UPF-7.html",
+   "price": "$269,000",
+   "price_value": 269000,
+   "location": "St Matthews, SC",
+   "date_posted": "November 12, 2026",
+   "date": "2026-11-12",
+   "site": "Barnstormers.com"
+  },
+  {
+   "title": "Waco UPF-7",
+   "url": "https://www.barnstormers.com/classified-2082788-WACO-UPF-7.html",
+   "price": "$289,855",
+   "price_value": 289855,
+   "location": "Unknown",
+   "date_posted": "November 9, 2026",
+   "date": "2026-11-09",
+   "site": "Barnstormers.com"
+  },
+  {
+   "title": "Waco UPF-7",
+   "url": "https://www.barnstormers.com/classified-2082800-WACO-UPF-7.html",
+   "price": "$308,660",
+   "price_value": 308660,
+   "location": "Faribault, MN",
+   "date_posted": "November 9, 2026",
+   "date": "2026-11-09",
+   "site": "Barnstormers.com"
+  },
+  {
+   "title": "1941 Waco UPF-7",
+   "url": "https://www.barnstormers.com/classified-2081014-1941-Waco-UPF-7-Project.html",
+   "price": "$45,000",
+   "price_value": 45000,
+   "location": "Wichita, KS",
+   "date_posted": "October 30, 2026",
+   "date": "2026-10-30",
+   "site": "Barnstormers.com"
+  }
+ ]
+}
