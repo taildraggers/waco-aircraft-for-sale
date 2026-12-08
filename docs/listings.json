@@ -1,8 +1,8 @@
 {
  "version": 1,
  "page_title": "Other Waco Ads on the Web",
- "updated": "2026-12-08T02:48:40+00:00",
- "count": 6,
+ "updated": "2026-12-08T23:55:51+00:00",
+ "count": 7,
  "disclaimer": "External listings are provided for informational purposes. Taildraggers.com is not affiliated with or endorsed by the originating listing sites. Listing information remains the responsibility of the original publisher. Clicking an external listing will take you to the source website.",
  "search_heading": "Search More Waco Listings",
  "search_intro": "View additional Waco listings at these fine sites:",
@@ -21,6 +21,16 @@
   }
  ],
  "listings": [
+  {
+   "title": "Waco UPF-7",
+   "url": "https://www.barnstormers.com/classified-2087861-WACO-UPF-7.html",
+   "price": "$149,000",
+   "price_value": 149000,
+   "location": "King Salmon, AK",
+   "date_posted": "December 8, 2026",
+   "date": "2026-12-08",
+   "site": "Barnstormers.com"
+  },
   {
    "title": "Waco",
    "url": "https://www.barnstormers.com/classified-1789264-Waco-BSO-For-sale.html",
