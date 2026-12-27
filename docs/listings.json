@@ -1,8 +1,8 @@
 {
  "version": 1,
  "page_title": "Other Waco Ads on the Web",
- "updated": "2026-12-26T13:07:02+00:00",
- "count": 3,
+ "updated": "2026-12-27T13:06:55+00:00",
+ "count": 4,
  "disclaimer": "External listings are provided for informational purposes. Taildraggers.com is not affiliated with or endorsed by the originating listing sites. Listing information remains the responsibility of the original publisher. Clicking an external listing will take you to the source website.",
  "search_heading": "Search More Waco Listings",
  "search_intro": "View additional Waco listings at these fine sites:",
@@ -21,6 +21,16 @@
   }
  ],
  "listings": [
+  {
+   "title": "1988 Waco YMF",
+   "url": "https://www.barnstormers.com/classified-2090962-1988-Classic-Aircraft-Waco-YMF.html",
+   "price": "$125,000",
+   "price_value": 125000,
+   "location": "Berlin, MD",
+   "date_posted": "December 26, 2026",
+   "date": "2026-12-26",
+   "site": "Barnstormers.com"
+  },
   {
    "title": "Waco UPF-7",
    "url": "https://www.barnstormers.com/classified-2087861-WACO-UPF-7.html",
